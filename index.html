@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A modern introduction to Valorant: agents, maps, weapons and more." />
+  <meta name="theme-color" content="#0f1923" />
+  <title>Valorant Introduction</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23ff4655'/%3E%3Cpath d='M50 15 L70 50 L50 85 L30 50 Z' fill='%230f1923'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="#/home" class="logo">
+      <span class="logo-mark">V</span>
+      <span class="logo-text">VALORANT<span>INTRO</span></span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#/home" data-nav="home">Home</a>
+      <a href="#/agents" data-nav="agents">Agents</a>
+      <a href="#/maps" data-nav="maps">Maps</a>
+      <a href="#/weapons" data-nav="weapons">Weapons</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <i data-lucide="menu"></i>
+    </button>
+  </header>
+
+  <main id="app">
+    <!-- Views are rendered here by src/main.ts -->
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Fan-made introduction site. Data from
+      <a href="https://valorant-api.com" target="_blank" rel="noopener">valorant-api.com</a>.
+      Not affiliated with Riot Games.
+    </p>
+  </footer>
+
+  <div class="modal-overlay" id="modal-overlay" hidden>
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"></div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
